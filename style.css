@@ -1,0 +1,193 @@
+/* ===== ESCOLHA 1: CORES (alternativa A) ===== */
+:root {
+  --fundo: #f1eee6;
+  --app: #faf8f3;
+  --principal: #55654f;
+  --suave: #e2e6d8;
+  --texto: #3a3a35;
+}
+
+/* ===== ESCOLHA 2: FONTE DOS TÍTULOS (alternativa A) ===== */
+h1,
+h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+}
+
+/* ===== PARTE FIXA (não precisa mexer) ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  align-items: start;
+  max-width: 1100px;
+  margin: 40px auto;
+  background-color: var(--app);
+  border-radius: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.topo,
+.menu {
+  grid-column: 1 / -1;
+}
+
+.data {
+  margin: 0;
+  font-size: 14px;
+}
+
+.topo h1 {
+  margin: 4px 0;
+  color: var(--principal);
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.frase,
+.destaque p {
+  margin: 0;
+}
+
+.etiqueta {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.destaque h2 {
+  margin: 4px 0;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 24px;
+  border: 1px solid var(--principal);
+  border-radius: 30px;
+  color: var(--principal);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.servicos h2 {
+  margin: 0 0 14px;
+  color: var(--principal);
+  font-size: 22px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.item::after {
+  content: "›";
+  margin-left: auto;
+  color: var(--principal);
+  font-size: 28px;
+}
+
+.texto strong {
+  display: block;
+}
+
+.texto small {
+  font-size: 14px;
+}
+
+.menu {
+  order: -1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 32px;
+  padding: 18px 32px;
+  border-bottom: 1px solid var(--suave);
+}
+
+.menu a {
+  color: var(--principal);
+  font-size: 15px;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  outline: 2px solid var(--principal);
+  outline-offset: 3px;
+}
+
+.rodape {
+  padding: 0 20px 30px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ===== ESCOLHA 3: CARTÃO DO ATENDIMENTO (alternativa A) ===== */
+.destaque {
+  margin: 0 24px 28px;
+  padding: 24px;
+  background-color: var(--suave);
+  border-radius: 26px;
+}
+
+/* ===== ESCOLHA 4: ÍCONES (alternativa A) ===== */
+.icone {
+  width: 50px;
+  height: 50px;
+  padding: 11px;
+  border-radius: 50%;
+  background-color: var(--suave);
+  opacity: 0.8;
+}
+
+/* ===== ESCOLHA 5: ESPAÇAMENTO (alternativa A) ===== */
+.topo {
+  padding: 36px 28px 22px;
+}
+
+.servicos {
+  padding: 0 24px 12px;
+}
+
+.item {
+  padding: 12px 16px;
+  margin-bottom: 10px;
+}
+
+/* ===== RESPONSIVO: CELULAR (não precisa mexer) ===== */
+@media (max-width: 800px) {
+  .app {
+    grid-template-columns: 1fr;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .menu {
+    order: 0;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 18px 10px;
+    border-bottom: none;
+    border-top: 1px solid var(--suave);
+  }
+}
